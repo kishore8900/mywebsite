@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Website</title>
+</head>
+<body>
+
+<h1>Kishore Website</h1>
+<p>This is my first website.</p>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kishore Website</title>
+</head>
+<body style="background-color:lightblue; text-align:center;">
+
+    <h1>Welcome to My Website</h1>
+
+    <p>I am learning web development.</p>
+
+    <button>Click Me</button>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kishore Website</title>
+</head>
+<body style="background-color:#f0f8ff; text-align:center;">
+
+    <h1>Kishore's Website</h1>
+
+    <p>Welcome to my first website.</p>
+
+    <button onclick="alert('Hello!')">
+        Click Me
+    </button>
+
+</body>
+</html>
+<a href="#">Home</a> |
+<a href="#">About</a> |
+<a href="#">Contact</a>
+<a href="about.html">About</a>
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: lightblue;
+}
+
+h1 {
+    color: darkblue;
+}
+
+a {
+    text-decoration: none;
+    margin: 10px;
+}
+</style>
+<h1>Kishore's Website</h1>
+
+<img src="myphoto.jpg" width="250">
+
+<p>Welcome to my first website.</p>
